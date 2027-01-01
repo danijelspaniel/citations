@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>David Goggins</title>
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="video.css">
+	<link rel="stylesheet" href="nav.css">
+
+	<style>
+		body {
+			font-family: "Anton", sans-serif;
+			background: #14150f;
+			color: #e8e2cf;
+		}
+
+		/* une conversation : une phrase a gauche, la reponse a droite */
+		header { justify-content: space-between; }
+		h1 {
+			font-size: 8.5vw;
+			font-weight: 400;
+			line-height: 1.05;
+			text-transform: uppercase;
+			margin: 0;
+		}
+		h1.reponse { text-align: right; }
+	</style>
+</head>
+<body>
+
+	<!-- video (sans son, c'est la musique en dessous qu'on entend) -->
+	<video src="videos/david-goggins.mp4" autoplay muted loop playsinline></video>
+
+	<!-- musique -->
+	<audio id="musique" src="sons/accueil.mp3" autoplay loop></audio>
+	<button id="son" onclick="musique.paused ? musique.play() : musique.pause()">son on / off</button>
+
+	<!-- citation -->
+	<header>
+		<h1>The most important conversations you'll ever have</h1>
+		<h1 class="reponse">are the ones you'll have with yourself.</h1>
+		<p>David Goggins, Can't Hurt Me, 2018</p>
+	</header>
+
+	<!-- navigation -->
+	<nav id="panel">
+		<a href="ronnie-coleman.html">prev</a>
+		<a href="index.html">home</a>
+		<a href="rocky-balboa.html">next</a>
+	</nav>
+	<!-- navigation -->
+
+</body>
+</html>

@@ -3,39 +3,57 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Projet citation de Daniel</title>
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="video.css">
     <style>
         body{
-            font-family: sans-serif; 
+            font-family: "Space Grotesk", sans-serif;
+            background: #000 url("images/accueil.jpg");
+            background-size: cover;
+            background-position: center;
+            color: #fff;
         }
+        header { justify-content: space-between; }
+        h1 { font-size: 7vw; font-weight: 300; line-height: 1; margin: 0; max-width: 8em; }
+        ol { padding-left: 1.5em; line-height: 1.6; }
+        a { color: inherit; text-decoration: none; }
+        a:hover { text-decoration: underline; }
     </style>
 </head>
 <body>
-    
+
+    <!-- musique -->
+    <audio id="musique" src="sons/accueil.mp3" autoplay loop></audio>
+    <button id="son" onclick="musique.paused ? musique.play() : musique.pause()">son on / off</button>
+
+    <header>
     <h1>Projet citation de Daniel</h1>
 
 
     <ol>
-        <li>
-
-            <a href="citation-Josh Olson.html">Josh Olson</a>
-
-        </li>
-        <li>
-
-            <a href="citation-jspencore.html">jspencore</a>
-
-        </li>
+        <li><a href="david-goggins.html">David Goggins</a></li>
+        <li><a href="rocky-balboa.html">Rocky Balboa</a></li>
+        <li><a href="muhammad-ali.html">Muhammad Ali</a></li>
+        <li><a href="kobe-bryant.html">Kobe Bryant</a></li>
+        <li><a href="arnold-schwarzenegger.html">Arnold Schwarzenegger</a></li>
+        <li><a href="mike-tyson.html">Mike Tyson</a></li>
+        <li><a href="ronnie-coleman.html">Ronnie Coleman</a></li>
     </ol>
+    </header>
 
-    <!-- navigation -->
-    <link rel="stylesheet" href="nav.css">
-    <nav id="panel">
-            <a href="citation8-">prev</a>
-            <a href="index.html">home</a>
-            <a href="citation1">next</a>
-    </nav>
-    <!-- navigation -->
+	<!-- navigation -->
+	<link rel="stylesheet" href="nav.css">
+	<nav id="panel">
+		<a href="ronnie-coleman.html">prev</a>
+		<a href="index.html">home</a>
+		<a href="david-goggins.html">next</a>
+	</nav>
+	<!-- navigation -->
 
 </body>
 </html>

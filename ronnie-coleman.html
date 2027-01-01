@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Ronnie Coleman</title>
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;400;900&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="video.css">
+	<link rel="stylesheet" href="nav.css">
+
+	<style>
+		body {
+			font-family: "Inter", sans-serif;
+			background: #3f6b7d;
+			color: #fff;
+		}
+
+		/* illustratif : on passe de la typo la plus fine a la plus lourde */
+		header { justify-content: space-between; }
+		h1 { margin: 0; line-height: 1; letter-spacing: -0.04em; }
+		h1.fin { font-size: 6.5vw; font-weight: 100; }
+		h1.moyen { font-size: 5vw; font-weight: 400; }
+		h1.lourd { font-size: 15vw; font-weight: 900; line-height: 0.85; }
+	</style>
+</head>
+<body>
+
+	<!-- video (sans son, c'est la musique en dessous qu'on entend) -->
+	<video src="videos/ronnie-coleman.mp4" autoplay muted loop playsinline></video>
+
+	<!-- musique -->
+	<audio id="musique" src="sons/accueil.mp3" autoplay loop></audio>
+	<button id="son" onclick="musique.paused ? musique.play() : musique.pause()">son on / off</button>
+
+	<!-- citation -->
+	<header>
+		<h1 class="fin">Everybody wants to be a bodybuilder,</h1>
+		<h1 class="moyen">but nobody wants to lift no</h1>
+		<h1 class="lourd">heavy-ass weights.</h1>
+		<p>Ronnie Coleman</p>
+	</header>
+
+	<!-- navigation -->
+	<nav id="panel">
+		<a href="mike-tyson.html">prev</a>
+		<a href="index.html">home</a>
+		<a href="david-goggins.html">next</a>
+	</nav>
+	<!-- navigation -->
+
+</body>
+</html>

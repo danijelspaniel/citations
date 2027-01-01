@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Arnold Schwarzenegger</title>
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="video.css">
+	<link rel="stylesheet" href="nav.css">
+
+	<style>
+		body {
+			font-family: "Space Mono", monospace;
+			background: #4a2c12;
+			color: #ffdca8;
+		}
+
+		/* les row (rangees) */
+		.row { display: flex; gap: 1rem; }
+		.row > * { flex: 1; }
+		/* les enfants du row (collonnes) */
+
+		header { justify-content: space-between; }
+		h1 { font-size: 4.6vw; line-height: 1.1; margin: 0; }
+
+		/* les colonnes descendent comme un escalier, puis remontent */
+		.descend h1:nth-of-type(2) { margin-top: 5vw; }
+		.descend h1:nth-of-type(3) { margin-top: 10vw; }
+		.monte { align-items: flex-end; }
+		.monte h1:nth-of-type(2) { margin-bottom: 5vw; }
+		.monte h1:nth-of-type(3) { margin-bottom: 10vw; }
+
+		@media (max-width: 630px){
+			h1 { font-size: 4.5vw; }
+		}
+	</style>
+</head>
+<body>
+
+	<!-- video (sans son, c'est la musique en dessous qu'on entend) -->
+	<video src="videos/arnold-schwarzenegger.mp4" autoplay muted loop playsinline></video>
+
+	<!-- musique -->
+	<audio id="musique" src="sons/accueil.mp3" autoplay loop></audio>
+	<button id="son" onclick="musique.paused ? musique.play() : musique.pause()">son on / off</button>
+
+	<!-- citation -->
+	<header>
+		<div class="row descend">
+			<h1>Strength</h1>
+			<h1>does not come from</h1>
+			<h1>winning.</h1>
+		</div>
+
+		<div class="row monte">
+			<h1>Your struggles</h1>
+			<h1>develop</h1>
+			<h1>your strengths.</h1>
+		</div>
+
+		<p>Arnold Schwarzenegger, 1982</p>
+	</header>
+
+	<!-- navigation -->
+	<nav id="panel">
+		<a href="kobe-bryant.html">prev</a>
+		<a href="index.html">home</a>
+		<a href="mike-tyson.html">next</a>
+	</nav>
+	<!-- navigation -->
+
+</body>
+</html>

@@ -1,0 +1,39 @@
+/* la video prend tout le premier ecran, derriere le texte */
+body { margin: 0; }
+
+video {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100vh;
+	object-fit: cover;
+	z-index: -1;
+	filter: grayscale(1) brightness(0.6);
+	mix-blend-mode: screen; /* la couleur du fond passe a travers le noir */
+}
+
+/* la citation */
+header {
+	min-height: 100vh;
+	box-sizing: border-box;
+	padding: 5rem 2rem 2rem 2rem;
+	display: flex;
+	flex-direction: column;
+}
+
+header p { margin: 1rem 0 0 0; }
+
+/* bouton pour le son */
+button#son {
+	position: fixed;
+	top: 1rem;
+	right: 1rem;
+	padding: 0.5rem;
+	background: none;
+	border: 1px solid;
+	color: inherit;
+	font-family: "Space Grotesk", sans-serif;
+	font-size: 1rem;
+	cursor: pointer;
+}

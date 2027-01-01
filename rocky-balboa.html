@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Rocky Balboa</title>
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=BBH+Bartle&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="video.css">
+	<link rel="stylesheet" href="nav.css">
+
+	<style>
+		/* Typographie */
+		body { font-family: "Space Grotesk", sans-serif; }
+		ol, h1 { font-family: "BBH Bartle", sans-serif; font-weight: 400; line-height: 1.15; margin: 0; }
+		ol { font-size: 4vw; list-style-position: inside; padding: 0; }
+		h1 { font-size: 7.5vw; }
+		p { font-weight: 300; }
+
+		/* Couleurs */
+		body {
+			background-color: #7d1212;
+			color: #ffe3cf;
+		}
+
+		header { justify-content: space-between; }
+	</style>
+</head>
+<body>
+
+	<!-- video (sans son, c'est la musique en dessous qu'on entend) -->
+	<video src="videos/rocky-balboa.mp4" autoplay muted loop playsinline></video>
+
+	<!-- musique -->
+	<audio id="musique" src="sons/accueil.mp3" autoplay loop></audio>
+	<button id="son" onclick="musique.paused ? musique.play() : musique.pause()">son on / off</button>
+
+	<!-- citation -->
+	<header>
+		<ol>
+			<li>You,</li>
+			<li>me,</li>
+			<li>or nobody</li>
+		</ol>
+		<div>
+			<h1>is gonna hit as hard as life.</h1>
+			<p>Rocky Balboa, 2006</p>
+		</div>
+	</header>
+
+	<!-- navigation -->
+	<nav id="panel">
+		<a href="david-goggins.html">prev</a>
+		<a href="index.html">home</a>
+		<a href="muhammad-ali.html">next</a>
+	</nav>
+	<!-- navigation -->
+
+</body>
+</html>

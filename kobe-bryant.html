@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Kobe Bryant</title>
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;800&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="video.css">
+	<link rel="stylesheet" href="nav.css">
+
+	<style>
+		body {
+			font-family: "Unbounded", sans-serif;
+			background: #33145e;
+			color: #fdb927;
+		}
+
+		/* 3 boites : celle du milieu reste vide, on ne s'y repose pas */
+		section { display: flex; gap: 1rem; flex: 1; }
+		div {
+			flex: 1;
+			outline: 1px solid #fdb927;
+			padding: 1.5rem;
+			font-size: 3.6vw;
+			font-weight: 800;
+			line-height: 1.1;
+		}
+		div:nth-of-type(3) { align-self: flex-end; }
+
+		p { font-weight: 300; margin: 2rem 0 0 0; }
+
+		@media (max-width: 630px){
+			section { flex-direction: column; }
+			div { font-size: 2rem; }
+			div:nth-of-type(3) { align-self: stretch; }
+		}
+	</style>
+</head>
+<body>
+
+	<!-- video (sans son, c'est la musique en dessous qu'on entend) -->
+	<video src="videos/kobe-bryant.mp4" autoplay muted loop playsinline></video>
+
+	<!-- musique -->
+	<audio id="musique" src="sons/accueil.mp3" autoplay loop></audio>
+	<button id="son" onclick="musique.paused ? musique.play() : musique.pause()">son on / off</button>
+
+	<!-- citation -->
+	<header>
+		<section>
+			<div>Rest at the end,</div>
+			<div></div>
+			<div>not in the middle.</div>
+		</section>
+		<p>Kobe Bryant, quoting his English teacher</p>
+	</header>
+
+	<!-- navigation -->
+	<nav id="panel">
+		<a href="muhammad-ali.html">prev</a>
+		<a href="index.html">home</a>
+		<a href="arnold-schwarzenegger.html">next</a>
+	</nav>
+	<!-- navigation -->
+
+</body>
+</html>

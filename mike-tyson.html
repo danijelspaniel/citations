@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Mike Tyson</title>
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Special+Elite&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="video.css">
+	<link rel="stylesheet" href="nav.css">
+
+	<style>
+		body {
+			font-family: "Special Elite", serif;
+			background: #101010;
+			color: #eee;
+		}
+
+		div {
+			border: 1px solid #eee;
+			padding: 2rem;
+			font-size: 5.5vw;
+			line-height: 1.3;
+		}
+
+		/* illustratif : la premiere peur tremble, la deuxieme est calme */
+		span {
+			display: inline-block;
+			color: #ff2a1f;
+			font-size: 11vw;
+			line-height: 1;
+		}
+		span:nth-of-type(1) { transform: rotate(-14deg); }
+		span:nth-of-type(2) { transform: rotate(10deg) translateY(1vw); }
+		span:nth-of-type(3) { transform: rotate(-8deg) translateY(-1vw); }
+		span:nth-of-type(4) { transform: rotate(16deg); }
+		span.calme { transform: none; font-size: 5.5vw; border-bottom: 3px solid #ff2a1f; }
+
+		header { justify-content: center; }
+	</style>
+</head>
+<body>
+
+	<!-- video (sans son, c'est la musique en dessous qu'on entend) -->
+	<video src="videos/mike-tyson.mp4" autoplay muted loop playsinline></video>
+
+	<!-- musique -->
+	<audio id="musique" src="sons/accueil.mp3" autoplay loop></audio>
+	<button id="son" onclick="musique.paused ? musique.play() : musique.pause()">son on / off</button>
+
+	<!-- citation -->
+	<header>
+		<div>
+			<span>F</span><span>e</span><span>a</span><span>r</span>
+			is the greatest obstacle to learning.
+			But <span class="calme">fear</span> is your best friend.
+		</div>
+		<p>Mike Tyson, Undisputed Truth, 2013</p>
+	</header>
+
+	<!-- navigation -->
+	<nav id="panel">
+		<a href="arnold-schwarzenegger.html">prev</a>
+		<a href="index.html">home</a>
+		<a href="ronnie-coleman.html">next</a>
+	</nav>
+	<!-- navigation -->
+
+</body>
+</html>
